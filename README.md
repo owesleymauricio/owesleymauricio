@@ -1,161 +1,124 @@
-<h1 align="center">👋 Olá! Eu sou o Wesley</h1>
-
-<h3 align="center">Full Stack Developer • Backend • APIs • Cloud & DevOps</h3>
-
-<p align="center">
-  Desenvolvedor Full Stack com foco em <strong>aplicações web, APIs, integrações,<br>
-  banco de dados e automação de processos.</strong>
-</p>
+<!-- Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Wesley%20Mauricio&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%E2%80%A2%20Backend%20%E2%80%A2%20Cloud%20%26%20DevOps&descAlignY=58&descSize=16" width="100%"/>
 
 <p align="center">
-  Tenho interesse especial por <strong>backend, arquitetura, performance e infraestrutura</strong>,<br>
-  buscando compreender cada vez mais todo o ciclo de vida de uma aplicação.
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=520&lines=APIs+com+Node.js+e+NestJS;Apps+com+Next.js+e+React+Native;PostgreSQL+e+otimiza%C3%A7%C3%A3o+de+queries;Docker+%E2%80%A2+Kubernetes+%E2%80%A2+Observabilidade" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/owesleymauricio/">
-    <img src="https://img.shields.io/badge/LinkedIn-Wesley%20Mauricio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <a href="https://github.com/owesleymauricio">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=owesleymauricio&style=for-the-badge&color=2c5364&label=VISITAS"/>
 </p>
-
-<br>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
-Sou desenvolvedor **Full Stack**, atuando no desenvolvimento e evolução de aplicações web, APIs, integrações e soluções orientadas a dados.
+Sou desenvolvedor **Full Stack** e trabalho com aplicações web e mobile, APIs, integrações entre sistemas e automação de processos.
 
-No dia a dia trabalho principalmente com **Node.js, NestJS, TypeScript, Next.js, React, React Native e PostgreSQL**, além de automações e integrações entre diferentes sistemas.
+Meu interesse maior está no **backend**: arquitetura, performance, banco de dados e tudo o que acontece depois do `git push`, ou seja, como a aplicação é empacotada, implantada, monitorada e escalada.
 
-Atualmente estou aprofundando meus conhecimentos em **Docker, Kubernetes, arquitetura de software, observabilidade e cloud**, buscando evoluir não apenas no desenvolvimento, mas também na forma como aplicações são construídas, implantadas, monitoradas e escaladas.
-
-🎯 **Foco:** Backend • APIs • Banco de Dados • Arquitetura • DevOps
-
-<br>
-
----
-
-## 🚀 Tecnologias & Ferramentas
-
-### ⚙️ Backend & Banco de Dados
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts,postgres"/>
-</p>
-
-`Node.js` · `NestJS` · `TypeScript` · `PostgreSQL` · `REST APIs` · `SQL`
-
-### 🖥️ Frontend & Mobile
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css"/>
-</p>
-
-`Next.js` · `React` · `React Native` · `JavaScript` · `HTML` · `CSS`
-
-### 🐳 DevOps & Infraestrutura
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux"/>
-</p>
-
-`Docker` · `Kubernetes` · `Git` · `GitHub` · `Linux`
-
-### 🛠️ Ferramentas
-
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,postman"/>
-</p>
-
-`VS Code` · `Postman` · `DBeaver` · `Node-RED`
-
-<br>
+```ts
+const wesley = {
+  role: "Full Stack Developer",
+  focus: ["Backend", "APIs", "Banco de Dados", "Arquitetura", "DevOps"],
+  dayToDay: ["Node.js", "NestJS", "TypeScript", "Next.js", "React Native", "PostgreSQL"],
+  learning: ["Docker", "Kubernetes", "Observabilidade", "Cloud"],
+};
+```
 
 ---
 
-## 🧠 Atualmente estudando
+## 🚀 Stack
 
-Meu foco atual está em aprofundar conhecimentos que vão além do desenvolvimento da aplicação:
-
-* 🐳 **Docker** — containers e ambientes de execução
-* ☸️ **Kubernetes** — orquestração, deployments, services e escalabilidade
-* 🏗️ **Arquitetura de Software** — organização e evolução de aplicações
-* 📊 **Observabilidade** — métricas, logs e rastreamento
-* ☁️ **Cloud** — infraestrutura e execução de aplicações em produção
-
-Busco entender todo o caminho de uma aplicação:
-
-**Código → Aplicação → Container → Orquestração → Infraestrutura → Observabilidade**
-
-<br>
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><b>Backend & Dados</b></td>
+    <td align="center" width="25%"><b>Frontend & Mobile</b></td>
+    <td align="center" width="25%"><b>DevOps & Infra</b></td>
+    <td align="center" width="25%"><b>Ferramentas</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nodejs,nestjs,ts,postgres&perline=2"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=nextjs,react,js,html,css&perline=3"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,linux&perline=3"/></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode,postman&perline=2"/></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>REST APIs · SQL</sub></td>
+    <td align="center"><sub>React Native</sub></td>
+    <td align="center"><sub>CI/CD · Containers</sub></td>
+    <td align="center"><sub>DBeaver · Node-RED</sub></td>
+  </tr>
+</table>
 
 ---
 
 ## 🛠️ Projetos em destaque
 
 ### 💰 Finance SaaS
+Aplicação Full Stack para **gestão financeira pessoal e compartilhada**. É também meu laboratório para praticar arquitetura, containers e observabilidade de ponta a ponta.
 
-Aplicação Full Stack para **gestão financeira pessoal e compartilhada**, utilizada também como projeto prático para aprofundar conhecimentos em arquitetura moderna de aplicações.
-
-**Stack**
-
-`Next.js` · `Node.js` · `NestJS` · `TypeScript` · `PostgreSQL` · `Docker` · `Kubernetes`
-
-> 🚧 Projeto em desenvolvimento, com foco em arquitetura, containers, observabilidade e boas práticas.
-
----
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow?style=flat-square)
 
 ### ⚙️ APIs, Automações & Integrações
-
-Desenvolvimento de soluções para integração entre sistemas, automação de processos e implementação de regras de negócio.
-
-**Tecnologias**
+Integração entre sistemas, automação de processos e implementação de regras de negócio.
 
 `Node.js` · `NestJS` · `Node-RED` · `PostgreSQL` · `REST APIs` · `Webhooks`
 
----
-
 ### 📊 SQL & Dados
+Consultas e rotinas de **análise, reconciliação e transformação de dados**, sempre de olho na performance.
 
-Desenvolvimento de consultas e rotinas para **análise, reconciliação, transformação e processamento de dados**, com atenção especial à performance.
-
-**Conhecimentos**
-
-`PostgreSQL` · `CTEs` · `JSONB` · `Window Functions` · `Query Optimization`
-
-<br>
-
-
-## 💡 Além do código
-
-Tenho buscado entender não apenas **como desenvolver uma aplicação**, mas todo o ambiente necessário para que ela funcione de forma confiável em produção.
-
-Isso envolve desenvolvimento, banco de dados, containers, orquestração, infraestrutura e observabilidade.
-
-Meu objetivo é continuar evoluindo como **Full Stack Developer**, fortalecendo principalmente meus conhecimentos em **backend, arquitetura e infraestrutura**.
-
-<br>
+`CTEs` · `JSONB` · `Window Functions` · `Query Optimization`
 
 ---
 
-## 🤝 Vamos conversar?
+## 🧠 Trilha de estudos
+
+Quero dominar o caminho completo de uma aplicação:
 
 <p align="center">
-  Desenvolvimento • Backend • APIs • Arquitetura • DevOps
+  <b>Código</b> → <b>Aplicação</b> → <b>Container</b> → <b>Orquestração</b> → <b>Infraestrutura</b> → <b>Observabilidade</b>
+</p>
+
+| | Tema | O que estou estudando |
+|---|---|---|
+| 🐳 | **Docker** | Containers e ambientes de execução |
+| ☸️ | **Kubernetes** | Deployments, services e escalabilidade |
+| 🏗️ | **Arquitetura** | Organização e evolução de aplicações |
+| 📊 | **Observabilidade** | Métricas, logs e tracing |
+| ☁️ | **Cloud** | Aplicações rodando em produção |
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=owesleymauricio&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=owesleymauricio&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/owesleymauricio/">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/owesleymauricio">
-    <img src="https://img.shields.io/badge/GitHub-owesleymauricio-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img src="https://streak-stats.demolab.com?user=owesleymauricio&theme=tokyonight&hide_border=true"/>
 </p>
 
-<br>
+---
 
 <p align="center">
-  <strong>💻 Desenvolvimento, aprendizado e evolução contínua.</strong>
+  <b>💬 Vamos conversar?</b> Sempre aberto a trocar ideia sobre backend, APIs, arquitetura e DevOps.
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
